@@ -8,3 +8,4 @@
 
 - 用傅立叶几何参数调整，来做揭秘关卡的游戏。
 - 当然，得有自由创造模式。
+- ![IMG_0656](https://user-images.githubusercontent.com/20162996/179363653-bdb1ddb3-567d-4b61-aae5-503b3af1b918.jpeg)
